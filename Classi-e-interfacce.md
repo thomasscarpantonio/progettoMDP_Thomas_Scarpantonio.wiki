@@ -1,4 +1,3 @@
-# Classi e interfacce
 
 ## `model.entity` - creature
 | Classe | Tipo | Responsabilità |
