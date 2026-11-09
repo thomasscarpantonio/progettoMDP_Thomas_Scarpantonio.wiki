@@ -15,9 +15,9 @@ raccoglie tesori, compra equipaggiamento e sale di livello.
 | mouse | zaino (usa, equipaggia, vendi) e pulsanti |
 
 ## Indice della Wiki
-1. [Funzionalità implementate](Funzionalita)
-2. [Responsabilità e architettura](Responsabilita-e-architettura)
+1. [Funzionalità implementate](Funzionalità)
+2. [Responsabilità e architettura](Responsabilità-e-architettura)
 3. [Classi e interfacce](Classi-e-interfacce)
 4. [Organizzazione dei dati e persistenza](Dati-e-persistenza)
-5. [Estendibilità: come integrare nuove funzionalità](Estendibilita)
+5. [Estendibilità: come integrare nuove funzionalità](Estendibilità)
 6. [Dichiarazione di utilizzo di strumenti di AI](Dichiarazione-uso-AI)
