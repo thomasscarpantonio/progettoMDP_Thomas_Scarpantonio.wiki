@@ -1,5 +1,4 @@
 # Funzionalità implementate
-
 ## Eroi (classi giocabili)
 Alla creazione della partita si sceglie un nome e una classe. Ogni classe ha statistiche iniziali, un'arma di partenza e
 un'**abilità speciale** che costa punti mana (MP).
