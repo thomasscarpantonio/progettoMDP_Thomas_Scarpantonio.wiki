@@ -1,4 +1,3 @@
-# Responsabilità e architettura
 
 ## Idea di fondo
 Il progetto è diviso in strati con **un solo verso di dipendenza**: l'interfaccia conosce il motore di gioco, il motore
