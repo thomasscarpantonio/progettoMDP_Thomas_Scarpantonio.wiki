@@ -15,13 +15,13 @@ progettoMDP_Thomas_Scarpantonio/
 └── src/
     ├── main/
     │   ├── java/it.unicam.cs.mpgc.rpg129518/
-    │   │   ├── content/         lettura dei dati di gioco da file
-    │   │   ├── engine/     Game: coordina la partita
-    │   │   ├── generation/    generazione dei dungeon e costruzione del villaggio
-    │   │   ├── gui/  interfaccia JavaFX (e gui/graphics per il disegno)
-    │   │   ├── model/       regole di gioco: entity, item, combat, world
-    │   │   └── persistence/            salvataggio e caricamento (JSON, XML)
-    │   └── resources/         items.json, monsters.json, dungeons.json, village.txt, style.css
+    │   │   ├── content/   lettura dei dati di gioco da file
+    │   │   ├── engine/   Game: coordina la partita
+    │   │   ├── generation/   generazione dei dungeon e costruzione del villaggio
+    │   │   ├── gui/   interfaccia JavaFX (e gui/graphics per il disegno)
+    │   │   ├── model/   regole di gioco: entity, item, combat, world
+    │   │   └── persistence/   salvataggio e caricamento (JSON, XML)
+    │   └── resources/   items.json, monsters.json, dungeons.json, village.txt, style.css
     └── test/java/it.unicam.cs.mpgc.rpg129518/       test JUnit
 ```
 
