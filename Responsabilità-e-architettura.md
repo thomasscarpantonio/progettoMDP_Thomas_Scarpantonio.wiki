@@ -18,18 +18,18 @@ Conseguenza: la logica di gioco non contiene nessuna riga di grafica. Per portar
 I package sono relativi alla radice `it.unicam.cs.mpgc.rpg129518`.
 
 ## Responsabilità individuate
-| Responsabilità | Package / classe che se ne occupa                      |
+| Responsabilità | Package / classe che se ne occupa|
 |---|--------------------------------------------------------|
-| Rappresentare creature, statistiche e punti ferita | `model.entity` (`Entity`, `Player`, `Monster`, `Boss`) |
-| Rappresentare oggetti, equipaggiamento e zaino | `model.item`                                           |
-| Regole del combattimento, calcolo dei danni, abilità | `model.combat`                                         |
-| Rappresentare mappe, caselle, oggetti sulla mappa, stanze | `model.world`                                          |
-| Generare i dungeon | `model.world.DungeonGenerator`                         |
-| Costruire il villaggio da file di testo | `model.world.MapParser`                                |
-| Leggere i dati di gioco (oggetti, mostri, dungeon) | `content`                                              |
-| Salvare e caricare le partite | `persistence`                                          |
-| Orchestrare la partita, gestire le fasi, notificare la grafica | `engine.Game`                                          |
-| Mostrare finestre, pulsanti, zaino, negozio, registro | `gui`                                                  |
+| Rappresentare creature, statistiche e punti ferita | `model.entity` (`Entity`, `Player`, `Monster`, `Boss`)|
+| Rappresentare oggetti, equipaggiamento e zaino | `model.item`|
+| Regole del combattimento, calcolo dei danni, abilità | `model.combat`|
+| Rappresentare mappe, caselle, oggetti sulla mappa, stanze | `model.world`|
+| Generare i dungeon | `generation.DungeonGenerator`|
+| Costruire il villaggio da file di testo | `generation.MapParser`|
+| Leggere i dati di gioco (oggetti, mostri, dungeon) | `content`|
+| Salvare e caricare le partite | `persistence`|
+| Orchestrare la partita, gestire le fasi, notificare la grafica | `engine.Game`|
+| Mostrare finestre, pulsanti, zaino, negozio, registro | `gui`|
 | Disegnare mappa, personaggi, mostri, scena di combattimento | `gui.graphics`|
 
 ## Pattern e scelte di progettazione
