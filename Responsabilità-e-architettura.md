@@ -30,7 +30,7 @@ I package sono relativi alla radice `it.unicam.cs.mpgc.rpg129518`.
 | Salvare e caricare le partite | `persistence`                                          |
 | Orchestrare la partita, gestire le fasi, notificare la grafica | `engine.Game`                                          |
 | Mostrare finestre, pulsanti, zaino, negozio, registro | `gui`                                                  |
-| Disegnare mappa, personaggi, mostri, scena di combattimento | `gui.graphics`                                         |
+| Disegnare mappa, personaggi, mostri, scena di combattimento | `gui.graphics`|
 
 ## Pattern e scelte di progettazione
 | Pattern / tecnica | Dove | A cosa serve |
