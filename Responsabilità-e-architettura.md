@@ -54,4 +54,4 @@ I package sono relativi alla radice `it.unicam.cs.mpgc.rpg129518`.
   `SaveRepository` sono intercambiabili.
 - **I - Interface Segregation:** interfacce piccole e mirate (`Consumable`, `Equippable`, `Ability`, `GameListener`).
 - **D - Dependency Inversion:** `Game` dipende dalle interfacce `SaveRepository` e (tramite `GameContent`) da
-  `ContentProvider`; le implementazioni concrete vengono scelte solo in `DungeonApp`.
+  `ContentProvider`; le implementazioni concrete vengono scelte solo in `DungeonApp`. Inoltre ItemUser e AbilityCatalog invertono due dipendenze che altrimenti sarebbero state circolari.
