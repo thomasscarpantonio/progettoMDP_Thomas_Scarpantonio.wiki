@@ -22,7 +22,7 @@ progettoMDP_Thomas_Scarpantonio/
     │   │   ├── model/   regole di gioco: entity, item, combat, world
     │   │   └── persistence/   salvataggio e caricamento (JSON, XML)
     │   └── resources/   items.json, monsters.json, dungeons.json, village.txt, style.css
-    └── test/java/it.unicam.cs.mpgc.rpg129518/       test JUnit
+    └── test/java/it.unicam.cs.mpgc.rpg129518/   test JUnit
 ```
 
 ## Struttura del gioco
