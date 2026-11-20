@@ -8,15 +8,19 @@ raccoglie tesori, compra equipaggiamento e sale di livello.
 ## Struttura del progetto
 ```
 progettoMDP_Thomas_Scarpantonio/
-├── build.gradle.kts           configurazione di Gradle (Java 25, JavaFX, Gson, JUnit)
+├── build.gradle.kts           
 ├── settings.gradle.kts
-├── gradlew, gradlew.bat       wrapper di Gradle
-├── saves/                     salvataggi (creata al primo salvataggio, non versionata)
+├── gradlew
+├── gradlew.bat
+├── README.md
+├── gradle/
+├── .idea/
+├── saves/     salvataggi (creata al primo salvataggio, non versionata)
 └── src/
     ├── main/
     │   ├── java/it.unicam.cs.mpgc.rpg129518/
     │   │   ├── content/   lettura dei dati di gioco da file
-    │   │   ├── engine/   Game: coordina la partita
+    │   │   ├── engine/   coordina la partita
     │   │   ├── generation/   generazione dei dungeon e costruzione del villaggio
     │   │   ├── gui/   interfaccia JavaFX (e gui/graphics per il disegno)
     │   │   ├── model/   regole di gioco: entity, item, combat, world
