@@ -22,7 +22,7 @@ Legenda del file `village.txt`: `T` albero, `H` edificio, `.` prato, `@` punto d
 1. `JsonContentProvider` (implementa `ContentProvider`) legge i file con Gson e li trasforma in *record*
    (`ItemDefinition`, `MonsterTemplate`, `DungeonDefinition`).
 2. `GameContent` costruisce il catalogo: una mappa id -> oggetto, una mappa id -> modello di mostro, la lista dei dungeon.
-3. Quando serve, il catalogo crea gli oggetti di gioco (`createMonster(id)`, `item(id)`, `createVillage()`).
+3. Quando serve, il catalogo crea gli oggetti di gioco (`createMonster(id)`, `item(id)`) e fornisce le righe del villaggio (`getVillageRows()`), che `MapParser`, nel package `generation`, trasforma nella mappa.
 
 Il resto del gioco non sa che i dati arrivano da file JSON: usa solo `GameContent`.
 
