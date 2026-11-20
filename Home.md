@@ -5,6 +5,26 @@ Gioco di ruolo (RPG) in Java con mappa esplorabile vista dall'alto, realizzato p
 Il giocatore sceglie un eroe, cammina nel villaggio, esplora dungeon generati a caso, combatte mostri e boss a turni,
 raccoglie tesori, compra equipaggiamento e sale di livello.
 
+## Struttura del progetto
+```
+progettoMDP_Thomas_Scarpantonio/
+├── build.gradle.kts           configurazione di Gradle (Java 25, JavaFX, Gson, JUnit)
+├── settings.gradle.kts
+├── gradlew, gradlew.bat       wrapper di Gradle
+├── saves/                     salvataggi (creata al primo salvataggio, non versionata)
+└── src/
+    ├── main/
+    │   ├── java/it.unicam.cs.mpgc.rpg129518/
+    │   │   ├── content/         lettura dei dati di gioco da file
+    │   │   ├── engine/     Game: coordina la partita
+    │   │   ├── generation/    generazione dei dungeon e costruzione del villaggio
+    │   │   ├── gui/  interfaccia JavaFX (e gui/graphics per il disegno)
+    │   │   ├── model/       regole di gioco: entity, item, combat, world
+    │   │   └── persistence/            salvataggio e caricamento (JSON, XML)
+    │   └── resources/         items.json, monsters.json, dungeons.json, village.txt, style.css
+    └── test/java/it.unicam.cs.mpgc.rpg129518/       test JUnit
+```
+
 ## Struttura del gioco
 - **3 eroi** giocabili: Guerriero, Mago, Ladro, ognuno con un'abilità speciale.
 - **Villaggio camminabile** con locanda, negozio, cristallo di salvataggio e tre cancelli.
