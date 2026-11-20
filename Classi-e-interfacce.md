@@ -6,7 +6,7 @@
 | `Player` | classe finale | l'eroe: livello, esperienza, mana, oro, zaino, arma e armatura equipaggiate; le statistiche derivano da classe e livello |
 | `Monster` | classe | nemico comune con ricompense (XP, oro) e comportamento d'attacco per turno |
 | `Boss` | classe | nemico speciale: ogni terzo turno raddoppia l'attacco |
-| `PlayerClass` | enum | classi giocabili (Guerriero, Mago, Ladro): statistiche iniziali, arma di partenza, abilità |
+| `PlayerClass` | enum | classi giocabili (Guerriero, Mago, Ladro): statistiche iniziali e arma di partenza |
 
 ## `model.item` - oggetti
 | Classe / interfaccia | Tipo | Responsabilità |
@@ -17,6 +17,7 @@
 | `Potion` | classe | pozione che ripristina PV e/o MP |
 | `Consumable` | interfaccia | oggetto che si consuma quando usato |
 | `Equippable` | interfaccia | oggetto che si può equipaggiare |
+| `ItemUser` | interfaccia | chi può usare o equipaggiare gli oggetti (la implementa `Player`): evita che gli oggetti dipendano dalle creature |
 | `ItemStack` | record | coppia oggetto/quantità (vista di sola lettura) |
 | `Inventory` | classe | zaino: mappa oggetto -> quantità, aggiunta, rimozione, ricerca per id |
 
@@ -29,6 +30,7 @@
 | `CombatState` | enum | `ONGOING`, `VICTORY`, `DEFEAT`, `FLED` |
 | `Ability` | interfaccia | abilità speciale: nome, costo in mana, calcolo del danno |
 | `PowerStrike`, `Fireball`, `DoubleStrike` | classi | le tre abilità delle classi giocabili |
+| `AbilityCatalog` | classe | associa a ogni classe giocabile la sua abilità speciale |
 
 ## `model.world` - mondo di gioco
 | Classe / interfaccia | Tipo | Responsabilità |
@@ -45,17 +47,21 @@
 | `RoomOutcome` | record | esito di un'interazione: messaggi ed eventuale mostro da combattere |
 | `Dungeon` | classe | un dungeon generato: nome, mappa, ricompensa finale |
 | `DungeonRun` | classe | esplorazione in corso (nemici rimasti) |
-| `DungeonGenerator` | classe | genera stanze, corridoi e contenuto di un dungeon |
-| `MapParser` | classe | costruisce la mappa del villaggio dal file `village.txt` |
 
 ## `content` - dati di gioco
 | Classe / interfaccia | Tipo | Responsabilità |
 |---|---|---|
 | `ContentProvider` | interfaccia | fonte dei contenuti di gioco |
 | `JsonContentProvider` | classe | legge i contenuti dai file JSON e dal file del villaggio |
-| `GameContent` | classe | catalogo di oggetti, mostri, dungeon e villaggio; crea oggetti e mostri a partire dagli id |
+| `GameContent` | classe | catalogo di oggetti, mostri, dungeon e righe di testo del villaggio |
 | `ItemDefinition`, `MonsterTemplate`, `DungeonDefinition` | record | "schede" lette dai file JSON; sanno costruire l'oggetto di gioco corrispondente |
 | `ItemType` | enum | tipo di oggetto nei file JSON (arma, armatura, pozione) |
+
+## `generation` - generazione dei dungeon e del villaggio
+| Classe | Responsabilità |
+|---|---|
+| `DungeonGenerator` | genera stanze, corridoi e contenuto di un dungeon a partire da una `DungeonDefinition` |
+| `MapParser` | costruisce la mappa del villaggio dalle righe di `village.txt` |
 
 ## `persistence` - salvataggi
 | Classe / interfaccia | Tipo | Responsabilità |
