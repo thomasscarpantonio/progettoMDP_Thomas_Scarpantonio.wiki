@@ -2,13 +2,14 @@
 ## Idea di fondo
 Il progetto è diviso in strati con **un solo verso di dipendenza**: l'interfaccia conosce il motore di gioco, il motore
 conosce il modello, ma il modello non sa nulla dell'interfaccia.
-
 ```
-   gui, gui.graphics     (JavaFX: finestre, tasti, disegno)
+   gui, gui.graphics                       (JavaFX: finestre, tasti, disegno)
           |
-        engine         (Game: coordina, applica le regole di flusso, avvisa gli osservatori)
+        engine                             (Game: coordina, applica le regole di flusso, avvisa gli osservatori)
           |
-   model, content, persistence   (regole, dati, salvataggi)
+   generation, persistence, content        (generazione dei dungeon, salvataggi, dati di gioco)
+          |
+        model                              (regole: entity, item, combat, world)
 ```
 
 Conseguenza: la logica di gioco non contiene nessuna riga di grafica. Per portare il gioco su un altro dispositivo
