@@ -11,7 +11,7 @@ Ho sottoposto all'AI messaggi di errore e avvisi incontrati durante lo sviluppo 
 - errori "Cannot resolve symbol" mostrati da intellij dopo aver provato a clonare il progetto, 
 dove non venivano riconosciute alcune classi quando in realtà esistevano, il nome era corretto e non contenevano errori, il quale
 si è rivelato essere solo un bug visivo(problema dell'indice di IntelliJ), infatti compilazione e avvio funzionavano lo stesso;
-Una semplice risincronizzazione di gradle bastava per eliminare gli errori (specificato anche nel readme);
+una semplice risincronizzazione di gradle bastava per eliminare gli errori (specificato anche nel readme);
 
 ### 2. Aiuto nella realizzazione della grafica
 L'AI mi ha aiutato a realizzare l'interfaccia grafica: la mappa vista dall'alto con camera, nebbia di guerra e minimappa, il
