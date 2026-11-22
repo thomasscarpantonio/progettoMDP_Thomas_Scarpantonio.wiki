@@ -44,7 +44,7 @@ I package sono relativi alla radice `it.unicam.cs.mpgc.rpg129518`.
 | **DTO + Mapper** | `SaveData`, `SaveMapper` | separare gli oggetti di gioco dal formato di salvataggio |
 | **Macchina a stati** | `GamePhase` | `HUB`, `EXPLORING`, `COMBAT`, `GAME_OVER`: ogni azione è valida solo in certe fasi |
 | **Composition root** | `DungeonApp` | l'unico punto in cui si scelgono le implementazioni concrete |
-| **Dependency Injection** | DungeonApp, Game | le dipendenze (salvataggio, generatore di dungeon, Random) vengono passate a Game dall'esterno
+| **Dependency Injection** | `DungeonApp`, `Game` | le dipendenze (salvataggio, generatore di dungeon, Random) vengono passate a Game dall'esterno
 
 ## Principi SOLID
 - **S - Single Responsibility:** ogni classe ha un compito. `DamageCalculator` calcola solo i danni, `SaveMapper` solo la
