@@ -62,7 +62,7 @@
 |---|---|
 | `DungeonGenerator` | genera stanze, corridoi e contenuto di un dungeon a partire da una `DungeonDefinition` |
 | `MapParser` | costruisce la mappa del villaggio dalle righe di `village.txt` |
-| `DungeonFactory` | interfaccia | costruisce un Dungeon a partire da una `DungeonDefinition` |
+| `DungeonFactory` | interfaccia che costruisce un Dungeon a partire da una `DungeonDefinition` |
 
 ## `persistence` - salvataggi
 | Classe / interfaccia | Tipo | Responsabilità |
