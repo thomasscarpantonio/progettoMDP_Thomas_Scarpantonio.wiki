@@ -62,6 +62,7 @@
 |---|---|
 | `DungeonGenerator` | genera stanze, corridoi e contenuto di un dungeon a partire da una `DungeonDefinition` |
 | `MapParser` | costruisce la mappa del villaggio dalle righe di `village.txt` |
+| `DungeonFactory` | interfaccia | costruisce un Dungeon a partire da una `DungeonDefinition` |
 
 ## `persistence` - salvataggi
 | Classe / interfaccia | Tipo | Responsabilità |
@@ -98,7 +99,7 @@
 | `ScenePanel` | scena animata del combattimento |
 | `Backdrop` | sfondi della scena di combattimento |
 | `SceneModel` | dati che descrivono cosa mostrare nella scena di combattimento |
-| `Draw` | funzioni di utilità per disegnare forme e testo |
+| `Draw` | funzioni di utilità per disegnare forme e testo con cache dei colori |
 
 ## Test (`src/test`)
 | Classe | Cosa verifica                                                                                               |
