@@ -44,6 +44,7 @@ I package sono relativi alla radice `it.unicam.cs.mpgc.rpg129518`.
 | **DTO + Mapper** | `SaveData`, `SaveMapper` | separare gli oggetti di gioco dal formato di salvataggio |
 | **Macchina a stati** | `GamePhase` | `HUB`, `EXPLORING`, `COMBAT`, `GAME_OVER`: ogni azione è valida solo in certe fasi |
 | **Composition root** | `DungeonApp` | l'unico punto in cui si scelgono le implementazioni concrete |
+| **Dependency Injection** | DungeonApp, Game | le dipendenze (salvataggio, generatore di dungeon, Random) vengono passate a Game dall'esterno
 
 ## Principi SOLID
 - **S - Single Responsibility:** ogni classe ha un compito. `DamageCalculator` calcola solo i danni, `SaveMapper` solo la
@@ -54,4 +55,4 @@ I package sono relativi alla radice `it.unicam.cs.mpgc.rpg129518`.
   `SaveRepository` sono intercambiabili.
 - **I - Interface Segregation:** interfacce piccole e mirate (`Consumable`, `Equippable`, `Ability`, `GameListener`).
 - **D - Dependency Inversion:** `Game` dipende dalle interfacce `SaveRepository` e (tramite `GameContent`) da
-  `ContentProvider`; le implementazioni concrete vengono scelte solo in `DungeonApp`. Inoltre ItemUser e AbilityCatalog invertono due dipendenze che altrimenti sarebbero state circolari.
+  `ContentProvider`; le implementazioni concrete vengono scelte solo in `DungeonApp`. Inoltre ItemUser e AbilityCatalog invertono due dipendenze che altrimenti sarebbero state circolari. Game dipende dalle interfacce SaveRepository e DungeonFactory, che riceve dal costruttore; le implementazioni concrete si scelgono solo in DungeonApp. Resta una dipendenza diretta da GameContent, MapParser e Combat.
