@@ -36,7 +36,7 @@ per un aspetto dedicato si aggiunge un caso nel metodo di disegno corrispondente
 - **Contenuti da un'altra fonte** (database, rete): nuova classe che implementa `ContentProvider`.
 
 ## 5. Dove si sceglie cosa usare
-Tutte le scelte di implementazione concreta (quale `ContentProvider`, quale `SaveRepository`, quale `DungeonFactory`, quale interfaccia grafica) sono in un unico punto, `DungeonApp`. `Game` riceve dall'esterno il salvataggio e il generatore di dungeon (*dependency injection*) e dipende dalle loro interfacce, non dalle implementazioni.
+Tutte le scelte di implementazione concreta (quale `ContentProvider`, quale `SaveRepository`, quale `DungeonFactory`, quale interfaccia grafica) sono in un unico punto, `DungeonApp`. `Game` riceve dall'esterno il salvataggio e il generatore di dungeon, e dipende dalle loro interfacce, non dalle implementazioni.
 
 ## Limiti noti
 
